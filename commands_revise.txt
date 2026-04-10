@@ -1,0 +1,10 @@
+npx create-expo-app MyProject
+cd MyProject
+npx expo start --tunnel
+
+after install nativewind from web
+
+rm -r -fo node_modules
+rm package-lock.json
+
+npm i
